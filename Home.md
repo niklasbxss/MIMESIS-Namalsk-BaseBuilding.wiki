@@ -15,7 +15,7 @@ To build you can use a hatchet or a hammer.
 
 If you want to disable/enable snapping Press X
 
-https://www.youtube.com/watch?v=-U8eEfrgO60
+<img src="https://camo.githubusercontent.com/3a10fa5da1d61cf8fc4178d303b7f4cfcfc8291e0f59d6f2328e59c2ec499d99/68747470733a2f2f692e696d6775722e636f6d2f64684b313657682e6a7067" alt="Dismantling your Base" data-canonical-src="https://i.imgur.com/dhK16Wh.jpg">
 
 You can also attach codelocks to doors and gates. By default they are 4 digits but can be changed by server hosters. You can tell how many digits the codelock is by the message "PIN CODES(X)" x being the number of digits.
 
