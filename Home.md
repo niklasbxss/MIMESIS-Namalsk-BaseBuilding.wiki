@@ -1,4 +1,4 @@
-Welcome to the MIMESIS-Namalsk-BaseBuilding wiki!
+### **Welcome to the MIMESIS-Namalsk-BaseBuilding wiki!**
 
 To create a territory you need to craft a flag. The recipe is 3 sticks and 1 rope ! (vanilla recipe)
 
